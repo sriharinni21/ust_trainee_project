@@ -10,7 +10,10 @@ __pycache__/
 # Environment files
 .env
 .env.*
+*.env
 
-# Code editor settings
+# VS Code
 .vscode/
 
+# macOS
+.DS_Store
