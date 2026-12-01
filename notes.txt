@@ -3,3 +3,4 @@ Day 1 Git Learning Notes
 - Git records project changes through commits.
 - The staging area holds changes selected for the next commit.
 - Git status helps identify untracked, modified and staged files.
+- Git diff displays unstaged changes.
