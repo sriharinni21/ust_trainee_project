@@ -6,7 +6,13 @@ def get_batch_info():
     }
 
 def main():
-    print("Hello, World!")
+    print("UST Trainee Project")
+
+    batch = get_batch_info()
+
+    print("Batch:", batch["batch_name"])
+    print("Trainee count:", batch["trainee_count"])
+    print("Start date:", batch["start_date"])
 
 
 if __name__ == "__main__":
