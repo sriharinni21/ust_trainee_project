@@ -18,4 +18,4 @@ def main():
 if __name__ == "__main__":
     main()
     
-"""UST Trainee Project -- Sprint 1 build"""
+"""UST Trainee Project -- Sprint 1 production CLI"""
