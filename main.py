@@ -1,5 +1,3 @@
-# Entry point for the trainee application
-
 def main():
     print("Hello, World!")
 
