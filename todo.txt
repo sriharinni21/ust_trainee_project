@@ -1,0 +1,4 @@
+Weekly Learning Goals
+
+1. Learn Git branching and merging.
+2. Understand remote repositories and collaboration.
